@@ -1,6 +1,6 @@
 # Final Submission Checklist — Nadi for Dubai Create AI Agents Championship 2026
 
-> Last updated: 2026-12-03.
+> Last updated: 2026-12-04.
 > Deadline: **Registration** 2027-01 · **Submission** 2027-01 · **Grand Final** 2027-05 (Week 1, Dubai).
 > Category: **Best Personal AI Agent** (New AI Agent ability track).
 
@@ -153,6 +153,7 @@ If any of these defaults are wrong, change them on the registration form itself 
 | **2026-12-03** | ✅ **6-minute pitch video hosted & judge-accessible** — restored `pitch-video/final_pitch.mp4` (24MB, 5:56, 1920×1080 16:9, h264+aac, 25fps) from git object db (commit `b126179`) after it was found missing from working tree; copied to `pitch-deck/final_pitch.mp4` so the existing Pages workflow (`pages.yml`, watches `pitch-deck/**`) deploys it. Pushed `ce72a1b` + `5efd9a2`. **Live & verified 200**: `https://lm203688.github.io/nadi-agent/pitch-deck/final_pitch.mp4` (24,094,025 bytes). **This is the unlisted URL to paste into the Pitch video field at submission.** |
 | **2026-11-16** | ✅ **Judge access confirmed** — repo **public** (no credentials), default branch `main`; live Pages all 200: `/` frontend demo, `/agent-team.html`, `/pitch-deck/` (Slide 4 demo plays). Prototype runs via `git clone` (6 commands, §3). Keep public & re-push before 2027-01-04. |
 | **2026-12-04** | ⏳ Submission Portal opens. |
+| **2026-12-04** | 🔵 **Submission Portal opens** — verified on Submit page (2026-12-04 08:57 Beijing): countdown **12:45:40** → portal link appears on the Submit page at **~21:42 Beijing (17:42 GST)** today. Link is not pre-placed; it appears when the countdown ends. 4 components all verified 200 (12-04 08:58). |
 | **2027-01-04** | ⬜ **Submission deadline** — upload prototype URL + pitch deck + demo video + summary report. |
 | **2027-01-29** | ⬜ **Semi-finalists announced** (新增日期，来自 11-10 邮件). |
 | **2027-05-06** | ⬜ **Grand Finale in Dubai** (12 finalists, 4 categories; prize pool AED 2.5M). |
@@ -170,7 +171,7 @@ If any of these defaults are wrong, change them on the registration form itself 
 3. ✅ Team size confirmed: **solo** (1).
 4. ✅ **Howspace welcome email received 2026-10-29** — Learning Platform access granted (personal link, do not forward). Live Workshops, Recordings, Community Chat open; Mentor Circle & Submission Portal open later.
 5. ⬜ Revoke the leaked GitHub tokens listed in the security notice (not required for the competition, but a personal-security must-do).
-6. ⬜ Host `demo-video/final.mp4` on a video platform (YouTube unlisted / Vimeo private) and paste the share URL into the Demo video field at **submission time (2027-01)** — the portal requires a hosted URL, not a local file.
+6. ✅ **Host the 2-minute demo** — FAQ Q2/Q13/Q16/Q17: the demo **must be embedded in Slide 4** and played during the 6-minute pitch video; a separate standalone demo upload is **not mandatory**. **Done 2026-11-16** — `demo_inagent.mp4` (2:00) embedded in Slide 4, live on GitHub Pages `https://lm203688.github.io/nadi-agent/pitch-deck/demo_inagent.mp4` (verified 200). No separate upload needed.
 7. ⬜ **Mentor Circle scheduled to open mid November** (confirmed via 11-10 email) — check the Championship Portal / Learning Platform for the mentorship application window.
 8. ⬜ Join the community groups shared at Q&A if you want peer support: **WhatsApp** `https://chat.whatsapp.com/EWtYRjnWX6xDyBxkHDbXc5` and **Telegram** `https://t.me/+da2ziPN8n6ZjY2Nk`.
 9. ⬜ **Reply to Mary Olawuyi's collaboration inquiry** (email 2026-10-29, subject "AI Agents") if you'd like to explore a partnership on a personal AI Agent — she is also building one. (Not required; optional networking.)
