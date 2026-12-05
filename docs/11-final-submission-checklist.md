@@ -154,6 +154,8 @@ If any of these defaults are wrong, change them on the registration form itself 
 | **2026-11-16** | ✅ **Judge access confirmed** — repo **public** (no credentials), default branch `main`; live Pages all 200: `/` frontend demo, `/agent-team.html`, `/pitch-deck/` (Slide 4 demo plays). Prototype runs via `git clone` (6 commands, §3). Keep public & re-push before 2027-01-04. |
 | **2026-12-04** | ⏳ Submission Portal opens. |
 | **2026-12-04** | 🔵 **Submission Portal opens** — verified on Submit page (2026-12-04 08:57 Beijing): countdown **12:45:40** → portal link appears on the Submit page at **~21:42 Beijing (17:42 GST)** today. Link is not pre-placed; it appears when the countdown ends. 4 components all verified 200 (12-04 08:58). |
+| **2026-12-04** | ✅ **Submission Portal CONFIRMED OPEN** — the Howspace Submit page now shows the **"Please Click Here to Submit"** button → modal **"You are about to leave the workspace"** → link **"Open in a new tab"**. Official encrypted platform: **`https://create-ai-agents-championship.awardsplatform.com/auth/login/yAPxvKdo`** (Awards Force; deadline shown on page **2027-01-04 23:59 GMT**, "01 Months 00 Days" countdown). **Login is a magic-link form**: `Email address` field + **"Continue"** button (also Forgot password / Register). **⚠️ BLOCKED: DataDome "访问暂时受限"** — the block is on **our residential IP `123.157.152.20`** ("您的IP位址与网路机器人相同"), triggered by high-frequency automated access. Affects BOTH the automated browser and the human browser (same IP). **Cloud fetch (WebFetch) CAN read the login page normally** → proves the platform itself is healthy; only our IP is blocked. **Decision: stop all access now to avoid extending the block; DataDome typically auto-clears in 24–48 h. Retry on the built-in browser 2026-12-05/06.** |
+| **2026-12-05** | ⬜ **Retry submission** (DataDome block should have cleared). 4 URLs all re-verified 200 on 2026-12-05 — see §10 for the exact fields to paste. |
 | **2027-01-04** | ⬜ **Submission deadline** — upload prototype URL + pitch deck + demo video + summary report. |
 | **2027-01-29** | ⬜ **Semi-finalists announced** (新增日期，来自 11-10 邮件). |
 | **2027-05-06** | ⬜ **Grand Finale in Dubai** (12 finalists, 4 categories; prize pool AED 2.5M). |
@@ -262,4 +264,34 @@ The official entry FAQ (Q2 "What am I required to submit?") states **FOUR compon
 - ⚠️ **Pitch video: NOT yet started** — no 6-minute pitch video exists, no face-on-camera recording (item 12).
 
 **This is the main remaining work before submission: convert the demo to an in-agent 2-minute demo, embed it in Slide 4, and record a 6-minute face-on-camera pitch video.**
+
+---
+
+## 10. Submission-day fill-in sheet (ready to paste, verified 2026-12-05)
+
+Portal entry chain (verified live 2026-12-04/05):
+
+1. <https://create-ai-agents-competition.in.howspace.com/submission> → button **"Please Click Here to Submit"**
+2. Modal **"You are leaving the workspace"** → **"Open in a new tab"**
+3. Login: **`https://create-ai-agents-championship.awardsplatform.com/auth/login/yAPxvKdo`**
+   - Magic-link form: **`Email address`** field → **"Continue"** → code/link lands in `463102527@qq.com`
+   - Alternates: **Forgot password**, **Register**
+
+Values to paste (all re-verified HTTP 200 on 2026-12-05):
+
+| Field | Value |
+|---|---|
+| AI Agent prototype | `https://lm203688.github.io/nadi-agent/` |
+| Pitch deck | `https://lm203688.github.io/nadi-agent/pitch-deck/` |
+| 2-minute demo (embedded Slide 4) | `https://lm203688.github.io/nadi-agent/pitch-deck/demo_inagent.mp4` (1,416,446 B, 2:00, 1080p16:9) |
+| 6-minute pitch video | `https://lm203688.github.io/nadi-agent/pitch-deck/final_pitch.mp4` (24,094,025 B, 5:56, 1920×1080) |
+| Entrant | Xing Li · `463102527@qq.com` · Internationally Based |
+| Category | Best Personal AI Agent |
+
+**Blocking issue (2026-12-04/05): DataDome "访问暂时受限" on residential IP `123.157.152.20`.**
+- Automated browser: 403, CAPTCHA iframe "您使用的IP位址与网路机器人相同".
+- Human browser: same IP, same block.
+- Cloud fetch (WebFetch): **reads the login page normally** → platform is healthy; only our IP is flagged.
+- **Action: no further access until the block clears (typically 24–48 h). Retry 2026-12-05/06 on the built-in browser; if still blocked, ask the user for a different egress IP (mobile hotspot / VPN) or submit manually.**
+- Deadline is **2027-01-04 23:59 GMT** → 30 days of slack. Do not re-trigger the block repeatedly.
 
